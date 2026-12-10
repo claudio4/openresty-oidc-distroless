@@ -1,4 +1,4 @@
-FROM docker.io/openresty/openresty:bookworm-fat@sha256:b18a82117c33dccb373de4f3db4566e79fb6d052872c41187b98e4743272a33e AS builder
+FROM docker.io/openresty/openresty:bookworm-fat@sha256:606095c07f85094ca098c4a89115f95a9aba1d55fbe5cf9cdfcd06aaa0350baf AS builder
 
 ARG LUA_OIDC_VERSION=1.9.2
 RUN luarocks install lua-resty-openidc ${LUA_OIDC_VERSION}
